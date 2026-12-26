@@ -2,7 +2,7 @@
   "server": {
     "host": "gamer1123.play.hosting", 
     "port": 25711,
-    "version": "1.21.4"
+    "version": "1.21.6"
   },
   "bot": {
     "username": "aurora_assistant",

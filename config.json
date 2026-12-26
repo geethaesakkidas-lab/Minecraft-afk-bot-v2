@@ -1,7 +1,7 @@
 {
   "server": {
-    "host": "ip_of_your_smp_server", 
-    "port": 42422,
+    "host": "gamer1123.play.hosting", 
+    "port": 25711,
     "version": "1.21.4"
   },
   "bot": {
